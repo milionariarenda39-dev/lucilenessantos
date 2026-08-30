@@ -3,13 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lucilene A. Santos | Massoterapeuta Humanizada</title>
+    <title>Lucilene Araújo Santos | Massoterapeuta Humanizada</title>
+    <!-- Importação das Fontes: Playfair Display (Elegante/Sofisticada) + Plus Jakarta Sans (Moderna/Leve) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
         }
 
         body {
@@ -18,82 +23,96 @@
             line-height: 1.6;
         }
 
+        /* BARRA DO TOPO: Azul Marinho com toque Dourado */
         header {
-            background-color: #FFFFFF;
-            padding: 20px 10%;
+            background-color: #0A192F;
+            padding: 16px 6%;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
             position: sticky;
             top: 0;
             z-index: 1000;
             border-bottom: 2px solid #D4AF37;
+            flex-wrap: wrap;
+            gap: 15px;
         }
 
-        .logo {
-            font-size: 1.4rem;
-            font-weight: bold;
-            color: #9A7B38;
-            letter-spacing: 1px;
+        .header-titulo {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* NOME DO TOPO: Playfair Display Elegante */
+        .logo-nome {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.8rem;
+            color: #E2C285;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .header-subtitulo {
+            color: #FFFFFF;
+            font-size: 0.9rem;
+            font-weight: 500;
+            padding-left: 16px;
+            border-left: 1px solid #334155;
+            letter-spacing: 0.3px;
         }
 
         nav a {
-            margin-left: 20px;
+            margin-left: 24px;
             text-decoration: none;
-            color: #666666;
+            color: #FFFFFF;
             font-weight: 500;
+            font-size: 0.95rem;
             transition: color 0.3s;
         }
 
         nav a:hover {
-            color: #9A7B38;
+            color: #E2C285;
         }
 
+        /* CORPO DO SITE */
         .hero {
-            padding: 80px 10%;
+            padding: 90px 10% 70px 10%;
             text-align: center;
             background-color: #FAF8F5;
         }
 
         .hero h1 {
-            font-size: 2.4rem;
-            color: #6B5421;
-            margin-bottom: 15px;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2.6rem;
+            color: #523F18;
+            font-weight: 700;
+            margin-bottom: 18px;
+            line-height: 1.25;
         }
 
         .hero p {
             font-size: 1.15rem;
             color: #666666;
             max-width: 650px;
-            margin: 0 auto 25px auto;
-        }
-
-        .subtitulo-tag {
-            display: inline-block;
-            background-color: #F3EBDD;
-            color: #8C6D2B;
-            padding: 6px 16px;
-            border-radius: 20px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            margin-bottom: 20px;
-            border: 1px solid #E2D3B4;
+            margin: 0 auto 30px auto;
         }
 
         .botoes-acao {
             display: flex;
             justify-content: center;
-            gap: 15px;
+            gap: 16px;
             flex-wrap: wrap;
         }
 
         .btn-whatsapp {
             background-color: #25D366;
             color: white;
-            padding: 15px 30px;
+            padding: 15px 32px;
             text-decoration: none;
-            font-weight: bold;
+            font-weight: 600;
             border-radius: 30px;
             display: inline-block;
             box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
@@ -108,9 +127,9 @@
         .btn-maps {
             background-color: #4285F4;
             color: white;
-            padding: 15px 30px;
+            padding: 15px 32px;
             text-decoration: none;
-            font-weight: bold;
+            font-weight: 600;
             border-radius: 30px;
             display: inline-block;
             box-shadow: 0 4px 12px rgba(66, 133, 244, 0.25);
@@ -128,14 +147,17 @@
         }
 
         .servicos h2 {
-            font-size: 2rem;
-            color: #6B5421;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2.2rem;
+            color: #523F18;
+            font-weight: 700;
             margin-bottom: 10px;
         }
 
         .servicos .subtitulo {
             color: #777777;
-            margin-bottom: 40px;
+            margin-bottom: 45px;
+            font-size: 1rem;
         }
 
         .cards-grid {
@@ -145,40 +167,43 @@
         }
 
         .card {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.04);
+            background: #FFFFFF;
+            padding: 35px 30px;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.03);
             text-align: left;
             border-top: 4px solid #C5A059;
         }
 
         .card h3 {
-            color: #6B5421;
-            font-size: 1.3rem;
-            margin-bottom: 10px;
+            font-family: 'Playfair Display', Georgia, serif;
+            color: #523F18;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 12px;
         }
 
         .card .descricao {
             color: #666666;
-            font-size: 0.95rem;
-            margin-bottom: 20px;
+            font-size: 0.98rem;
+            margin-bottom: 24px;
         }
 
         .precos-lista {
             list-style: none;
             background-color: #FAF8F5;
-            padding: 15px;
-            border-radius: 8px;
+            padding: 18px;
+            border-radius: 10px;
             border: 1px solid #F0EADF;
         }
 
         .precos-lista li {
-            padding: 8px 0;
+            padding: 10px 0;
             border-bottom: 1px dashed #E0D7C6;
             display: flex;
             justify-content: space-between;
             font-size: 0.95rem;
+            color: #4A443B;
         }
 
         .precos-lista li:last-child {
@@ -186,41 +211,49 @@
         }
 
         .precos-lista strong {
-            color: #9A7B38;
+            color: #8C6D2B;
+            font-weight: 700;
         }
 
         .localizacao-secao {
             background-color: #FFFFFF;
-            padding: 60px 10%;
+            padding: 70px 10%;
             text-align: center;
             border-top: 1px solid #F0EADF;
         }
 
         .localizacao-secao h2 {
-            color: #6B5421;
-            font-size: 1.8rem;
-            margin-bottom: 15px;
+            font-family: 'Playfair Display', Georgia, serif;
+            color: #523F18;
+            font-size: 2.1rem;
+            font-weight: 700;
+            margin-bottom: 20px;
         }
 
         .endereco-box {
             background-color: #FAF8F5;
             display: inline-block;
-            padding: 20px 30px;
+            padding: 22px 35px;
             border-radius: 12px;
             border: 1px solid #E2D3B4;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
+            color: #4A443B;
+            font-size: 1rem;
         }
 
         footer {
-            background-color: #3D3526;
+            background-color: #2E2619;
             color: #FAF8F5;
             text-align: center;
-            padding: 40px 10%;
+            padding: 45px 10%;
         }
 
         footer h3 {
+            font-family: 'Playfair Display', Georgia, serif;
             color: #E2C285;
-            margin-bottom: 15px;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 6px;
         }
 
         .contatos-rodape {
@@ -228,7 +261,7 @@
             justify-content: center;
             gap: 25px;
             flex-wrap: wrap;
-            margin: 20px 0;
+            margin: 22px 0;
             font-size: 0.95rem;
         }
 
@@ -244,15 +277,24 @@
         @media (max-width: 768px) {
             header {
                 flex-direction: column;
-                gap: 10px;
+                align-items: flex-start;
+            }
+
+            .header-subtitulo {
+                border-left: none;
+                padding-left: 0;
+            }
+
+            nav {
+                margin-top: 10px;
             }
 
             nav a {
-                margin: 0 10px;
+                margin: 0 12px 0 0;
             }
 
             .hero h1 {
-                font-size: 1.8rem;
+                font-size: 2.1rem;
             }
 
             .botoes-acao {
@@ -269,7 +311,10 @@
 <body>
 
     <header>
-        <div class="logo">Lucilene A. Santos</div>
+        <div class="header-titulo">
+            <span class="logo-nome">Lucilene Araújo Santos</span>
+            <span class="header-subtitulo">Massoterapeuta Humanizada • TopCorpus</span>
+        </div>
         <nav>
             <a href="#servicos">Tabela de Preços</a>
             <a href="#localizacao">Localização</a>
@@ -278,7 +323,6 @@
     </header>
 
     <section class="hero">
-        <span class="subtitulo-tag">Massoterapeuta Humanizada • TopCorpus</span>
         <h1>Cuidado que transforma seu corpo e sua autoestima!</h1>
         <p>Atendimento especializado com foco em relaxamento, alívio de dores e bem-estar.</p>
         
@@ -286,7 +330,7 @@
             <a href="https://wa.me/5511973230391?text=Olá,%20Lucilene!%20Gostaria%20de%20agendar%20um%20horário." class="btn-whatsapp" target="_blank">
                 Agendar Horário pelo WhatsApp
             </a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Rua+Severino+Bonandin,+130,+Jardim+das+Tulipas,+Jundiai+-+SP" class="btn-maps" target="_blank">
+            <a href="https://www.google.com/maps/search/?api=1&query=Rua+Severino+Bonandin+130+Jardim+das+Tulipas+Jundiai+SP" class="btn-maps" target="_blank">
                 📍 Abrir no Google Maps
             </a>
         </div>
@@ -294,11 +338,11 @@
 
     <section class="servicos" id="servicos">
         <h2>Serviços e Tabela de Preços</h2>
-        <p class="subtitulo">Quanto mais sessões, maior o desconto e o resultado! 😊</p>
+        <p class="subtitulo">Quanto mais sessões, maior o desconto e o resultado!</p>
 
         <div class="cards-grid">
             <div class="card">
-                <h3>Massagem TopCorpus 🩰</h3>
+                <h3>Massagem TopCorpus</h3>
                 <p class="descricao">Redutora de medidas ideal para modelar o corpo e valorizar sua autoestima.</p>
                 <ul class="precos-lista">
                     <li><span>1 sessão:</span> <strong>R$ 100,00</strong></li>
@@ -308,7 +352,7 @@
             </div>
 
             <div class="card">
-                <h3>Massagem Relaxante 💫</h3>
+                <h3>Massagem Relaxante</h3>
                 <p class="descricao">Especialmente desenvolvida para o alívio de dores, tensões musculares e estresse.</p>
                 <ul class="precos-lista">
                     <li><span>1 sessão:</span> <strong>R$ 90,00</strong></li>
@@ -327,15 +371,15 @@
             <p>Jardim das Tulipas — Jundiaí / SP</p>
         </div>
         <div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Rua+Severino+Bonandin,+130,+Jardim+das+Tulipas,+Jundiai+-+SP" class="btn-maps" target="_blank">
+            <a href="https://www.google.com/maps/search/?api=1&query=Rua+Severino+Bonandin+130+Jardim+das+Tulipas+Jundiai+SP" class="btn-maps" target="_blank">
                 Ver Rota no Google Maps
             </a>
         </div>
     </section>
 
     <footer id="contato">
-        <h3>Lucilene A. Santos 👐🏻</h3>
-        <p>Massoterapeuta Humanizada</p>
+        <h3>Lucilene Araújo Santos</h3>
+        <p>Massoterapeuta Humanizada • TopCorpus</p>
         
         <div class="contatos-rodape">
             <p>📷 Instagram: <a href="https://instagram.com/massoterapeutalusantos" target="_blank">@massoterapeutalusantos</a></p>
@@ -345,7 +389,7 @@
 
         <p>📍 Jundiaí / SP</p>
         <br>
-        <p style="font-size: 0.8rem; opacity: 0.6;">&copy; 2026 Todos os direitos reservados.</p>
+        <p style="font-size: 0.8rem; opacity: 0.6;">© 2026 Todos os direitos reservados.</p>
     </footer>
 
 </body>
