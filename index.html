@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucilene A. Santos | Massoterapeuta Humanizada</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: #4A443B;
+            background-color: #FAF8F5;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #FFFFFF;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid #D4AF37;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #9A7B38;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #666666;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #9A7B38;
+        }
+
+        .hero {
+            padding: 80px 10%;
+            text-align: center;
+            background-color: #FAF8F5;
+        }
+
+        .hero h1 {
+            font-size: 2.4rem;
+            color: #6B5421;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: #666666;
+            max-width: 650px;
+            margin: 0 auto 25px auto;
+        }
+
+        .subtitulo-tag {
+            display: inline-block;
+            background-color: #F3EBDD;
+            color: #8C6D2B;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            border: 1px solid #E2D3B4;
+        }
+
+        .botoes-acao {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            display: inline-block;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1EBE5D;
+            transform: translateY(-2px);
+        }
+
+        .btn-maps {
+            background-color: #4285F4;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            display: inline-block;
+            box-shadow: 0 4px 12px rgba(66, 133, 244, 0.25);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn-maps:hover {
+            background-color: #3367D6;
+            transform: translateY(-2px);
+        }
+
+        .servicos {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .servicos h2 {
+            font-size: 2rem;
+            color: #6B5421;
+            margin-bottom: 10px;
+        }
+
+        .servicos .subtitulo {
+            color: #777777;
+            margin-bottom: 40px;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.04);
+            text-align: left;
+            border-top: 4px solid #C5A059;
+        }
+
+        .card h3 {
+            color: #6B5421;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .card .descricao {
+            color: #666666;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .precos-lista {
+            list-style: none;
+            background-color: #FAF8F5;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #F0EADF;
+        }
+
+        .precos-lista li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #E0D7C6;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.95rem;
+        }
+
+        .precos-lista li:last-child {
+            border-bottom: none;
+        }
+
+        .precos-lista strong {
+            color: #9A7B38;
+        }
+
+        .localizacao-secao {
+            background-color: #FFFFFF;
+            padding: 60px 10%;
+            text-align: center;
+            border-top: 1px solid #F0EADF;
+        }
+
+        .localizacao-secao h2 {
+            color: #6B5421;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .endereco-box {
+            background-color: #FAF8F5;
+            display: inline-block;
+            padding: 20px 30px;
+            border-radius: 12px;
+            border: 1px solid #E2D3B4;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background-color: #3D3526;
+            color: #FAF8F5;
+            text-align: center;
+            padding: 40px 10%;
+        }
+
+        footer h3 {
+            color: #E2C285;
+            margin-bottom: 15px;
+        }
+
+        .contatos-rodape {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+
+        .contatos-rodape a {
+            color: #E2C285;
+            text-decoration: none;
+        }
+
+        .contatos-rodape a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 0 10px;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .botoes-acao {
+                flex-direction: column;
+            }
+
+            .contatos-rodape {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Lucilene A. Santos</div>
+        <nav>
+            <a href="#servicos">Tabela de Preços</a>
+            <a href="#localizacao">Localização</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <span class="subtitulo-tag">Massoterapeuta Humanizada • TopCorpus</span>
+        <h1>Cuidado que transforma seu corpo e sua autoestima!</h1>
+        <p>Atendimento especializado com foco em relaxamento, alívio de dores e bem-estar.</p>
+        
+        <div class="botoes-acao">
+            <a href="https://wa.me/5511973230391?text=Olá,%20Lucilene!%20Gostaria%20de%20agendar%20um%20horário." class="btn-whatsapp" target="_blank">
+                Agendar Horário pelo WhatsApp
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Rua+Severino+Bonandin,+130,+Jardim+das+Tulipas,+Jundiai+-+SP" class="btn-maps" target="_blank">
+                📍 Abrir no Google Maps
+            </a>
+        </div>
+    </section>
+
+    <section class="servicos" id="servicos">
+        <h2>Serviços e Tabela de Preços</h2>
+        <p class="subtitulo">Quanto mais sessões, maior o desconto e o resultado! 😊</p>
+
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Massagem TopCorpus 🩰</h3>
+                <p class="descricao">Redutora de medidas ideal para modelar o corpo e valorizar sua autoestima.</p>
+                <ul class="precos-lista">
+                    <li><span>1 sessão:</span> <strong>R$ 100,00</strong></li>
+                    <li><span>5 sessões:</span> <strong>R$ 90,00 <small>(cada)</small></strong></li>
+                    <li><span>10 sessões:</span> <strong>R$ 80,00 <small>(cada)</small></strong></li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Massagem Relaxante 💫</h3>
+                <p class="descricao">Especialmente desenvolvida para o alívio de dores, tensões musculares e estresse.</p>
+                <ul class="precos-lista">
+                    <li><span>1 sessão:</span> <strong>R$ 90,00</strong></li>
+                    <li><span>5 sessões:</span> <strong>R$ 80,00 <small>(cada)</small></strong></li>
+                    <li><span>10 sessões:</span> <strong>R$ 70,00 <small>(cada)</small></strong></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="localizacao-secao" id="localizacao">
+        <h2>Local de Atendimento</h2>
+        <div class="endereco-box">
+            <p><strong>📍 Endereço:</strong></p>
+            <p>Rua Severino Bonandin, 130</p>
+            <p>Jardim das Tulipas — Jundiaí / SP</p>
+        </div>
+        <div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Rua+Severino+Bonandin,+130,+Jardim+das+Tulipas,+Jundiai+-+SP" class="btn-maps" target="_blank">
+                Ver Rota no Google Maps
+            </a>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <h3>Lucilene A. Santos 👐🏻</h3>
+        <p>Massoterapeuta Humanizada</p>
+        
+        <div class="contatos-rodape">
+            <p>📷 Instagram: <a href="https://instagram.com/massoterapeutalusantos" target="_blank">@massoterapeutalusantos</a></p>
+            <p>✉️ E-mail: <a href="mailto:lucilenesantos5311@gmail.com">lucilenesantos5311@gmail.com</a></p>
+            <p>📱 WhatsApp: <a href="https://wa.me/5511973230391" target="_blank">(11) 97323-0391</a></p>
+        </div>
+
+        <p>📍 Jundiaí / SP</p>
+        <br>
+        <p style="font-size: 0.8rem; opacity: 0.6;">&copy; 2026 Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
